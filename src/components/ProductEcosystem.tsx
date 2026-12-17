@@ -7,7 +7,7 @@ import { useTranslations } from "next-intl";
 import { Link } from "@/i18n/navigation";
 import { products, type ProductId, type ProductInfo } from "@/lib/products";
 
-const homepageProductIds = ["radex", "mend", "adam"] satisfies ProductId[];
+const homepageProductIds = ["radex", "mend", "atria", "adam"] satisfies ProductId[];
 
 const productCardStyles: Record<
   ProductId,
@@ -20,6 +20,10 @@ const productCardStyles: Record<
   mend: {
     halo: "from-cyan-500 via-blue-500 to-indigo-500",
     icon: "bg-cyan-50 text-cyan-600 ring-cyan-100",
+  },
+  atria: {
+    halo: "from-rose-500 via-pink-500 to-red-500",
+    icon: "bg-rose-50 text-rose-600 ring-rose-100",
   },
   adam: {
     halo: "from-emerald-500 via-teal-500 to-cyan-500",
@@ -118,7 +122,7 @@ export default function ProductEcosystem() {
           </p>
         </div>
 
-        <div className="mt-12 grid gap-6 lg:grid-cols-3">
+        <div className="mt-12 grid gap-6 md:grid-cols-2 xl:grid-cols-4">
           {homepageProducts.map(
             ({ id, name, href, status }) => {
               const proof: string[] = t.raw(`proof.${id}`);

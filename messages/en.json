@@ -70,7 +70,7 @@
     },
     "productEcosystem": {
       "label": "Product ecosystem",
-      "heading": "Three active products, one connected clinical software suite.",
+      "heading": "Four products, one connected clinical software suite.",
       "description": "Move from radiology workflow to whole-facility control and intelligence without losing operational context between teams.",
       "proof": {
         "radex": [
@@ -84,6 +84,12 @@
           "Teams",
           "Maintenance",
           "Audit"
+        ],
+        "atria": [
+          "Echo reports",
+          "Android",
+          "Windows",
+          "PDF"
         ],
         "adam": [
           "AI orchestration",
@@ -148,6 +154,10 @@
     "mend": {
       "shortRole": "Facility operating system",
       "description": "A digital simulation of any medical facility, giving every team the dashboards and workflows needed to control operations from every corner."
+    },
+    "atria": {
+      "shortRole": "Echo reporting",
+      "description": "An echocardiography report writer for cardiologists: enter the measurements and findings, and ATRIA writes a branded PDF report on Android or Windows in under two minutes."
     },
     "adam": {
       "shortRole": "Under development",

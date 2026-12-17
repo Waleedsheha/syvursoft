@@ -1,8 +1,8 @@
 import type { LucideIcon } from "lucide-react";
-import { BrainCircuit, Building2, ScanLine } from "lucide-react";
+import { BrainCircuit, Building2, HeartPulse, ScanLine } from "lucide-react";
 
 /* Each product's role and description are in the messages, under products.<id>. */
-export type ProductId = "radex" | "mend" | "adam";
+export type ProductId = "radex" | "mend" | "atria" | "adam";
 
 export type ProductInfo = {
   id: ProductId;
@@ -27,6 +27,13 @@ export const products: ProductInfo[] = [
     href: "/mend",
     accent: "from-cyan-500 to-blue-600",
     Icon: Building2,
+  },
+  {
+    id: "atria",
+    name: "ATRIA",
+    href: "https://atria.syvursoft.com",
+    accent: "from-rose-500 to-red-600",
+    Icon: HeartPulse,
   },
   {
     id: "adam",
